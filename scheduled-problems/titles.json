@@ -1,0 +1,97 @@
+{
+  "version": 1,
+  "problems": [
+    {
+      "number": 1,
+      "title": "VALUE / FOR / BASE 표현식"
+    },
+    {
+      "number": 2,
+      "title": "내부 테이블 LOOP / READ TABLE / MODIFY"
+    },
+    {
+      "number": 3,
+      "title": "CHAR → INT 데이터 타입 변환"
+    },
+    {
+      "number": 4,
+      "title": "ALV DATA_CHANGED 이벤트"
+    },
+    {
+      "number": 5,
+      "title": "내부 테이블 표현식과 예외 처리"
+    },
+    {
+      "number": 6,
+      "title": "VALUE / FOR / LET / COND"
+    },
+    {
+      "number": 7,
+      "title": "CORRESPONDING / MAPPING / EXCEPT"
+    },
+    {
+      "number": 8,
+      "title": "SORTED TABLE과 FILTER"
+    },
+    {
+      "number": 9,
+      "title": "LOOP AT ... GROUP BY"
+    },
+    {
+      "number": 10,
+      "title": "`MODIFY TABLE`과 `MODIFY ... INDEX`"
+    },
+    {
+      "number": 11,
+      "title": "COLLECT 집계 키와 숫자형 필드 자동 합산 오류"
+    },
+    {
+      "number": 12,
+      "title": "FOR ALL ENTRIES와 빈 드라이빙 테이블 조회 오류"
+    },
+    {
+      "number": 13,
+      "title": "DELETE ADJACENT DUPLICATES와 최신 데이터 선별 오류"
+    },
+    {
+      "number": 14,
+      "title": "SELECT SINGLE과 불완전한 업무 키로 인한 최신 품목 조회 오류"
+    },
+    {
+      "number": 15,
+      "title": "VALUE ... FOR ... WHERE와 COND의 행 생성 논리 오류"
+    },
+    {
+      "number": 16,
+      "title": "ALV DATA_CHANGED 오류 프로토콜과 수량 입력 검증"
+    },
+    {
+      "number": 17,
+      "title": "VALUE BASE와 HASHED TABLE 중복 키 및 UPSERT 오류"
+    },
+    {
+      "number": 18,
+      "title": "EXACT와 CONV의 소수점 손실 검증"
+    },
+    {
+      "number": 19,
+      "title": "보조 테이블 키와 USING KEY를 활용한 반복 검색 성능 개선"
+    },
+    {
+      "number": 20,
+      "title": "REF TO와 내부 테이블 행 참조: 변경 이력의 값 복사 오류"
+    },
+    {
+      "number": 21,
+      "title": "ALV HOTSPOT_CLICK 이벤트와 업무 키 전달 오류"
+    },
+    {
+      "number": 22,
+      "title": "ALPHA 변환과 판매오더 업무 키 정규화"
+    },
+    {
+      "number": 23,
+      "title": "LEFT OUTER JOIN과 우측 테이블 조건 위치에 따른 누락 오류"
+    }
+  ]
+}
