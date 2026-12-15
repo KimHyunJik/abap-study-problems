@@ -92,6 +92,10 @@
     {
       "number": 23,
       "title": "LEFT OUTER JOIN과 우측 테이블 조건 위치에 따른 누락 오류"
+    },
+    {
+      "number": 24,
+      "title": "ALV 화면 갱신과 스크롤 위치 유지"
     }
   ]
 }
