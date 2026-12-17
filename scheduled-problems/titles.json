@@ -96,6 +96,10 @@
     {
       "number": 24,
       "title": "ALV 화면 갱신과 스크롤 위치 유지"
+    },
+    {
+      "number": 25,
+      "title": "REDUCE와 통화별 금액 집계 오류"
     }
   ]
 }
