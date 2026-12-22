@@ -100,6 +100,10 @@
     {
       "number": 25,
       "title": "REDUCE와 통화별 금액 집계 오류"
+    },
+    {
+      "number": 26,
+      "title": "동적 ASSIGN COMPONENT와 필드 심벌 재사용 오류"
     }
   ]
 }
