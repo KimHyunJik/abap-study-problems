@@ -104,6 +104,10 @@
     {
       "number": 26,
       "title": "동적 ASSIGN COMPONENT와 필드 심벌 재사용 오류"
+    },
+    {
+      "number": 27,
+      "title": "문자열 템플릿과 날짜 출력 형식의 인터페이스 오류"
     }
   ]
 }
