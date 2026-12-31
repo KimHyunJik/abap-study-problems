@@ -112,6 +112,10 @@
     {
       "number": 28,
       "title": "RANGE 테이블과 빈 선택 조건으로 인한 전체 데이터 처리 오류"
+    },
+    {
+      "number": 29,
+      "title": "ABAP SQL의 NULL과 초기값 구분 오류"
     }
   ]
 }
